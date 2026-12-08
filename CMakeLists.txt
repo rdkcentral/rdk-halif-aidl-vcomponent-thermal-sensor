@@ -40,6 +40,7 @@ set(PROJECT_INCLUDE_DIR "${PROJECT_SOURCE_DIR}/include")
 set(UTCONTROL_INCLUDE_DIR "${PROJECT_SOURCE_DIR}/ut-core/include")
 set(UTFRAMEWORK_INCLUDE_DIR "${PROJECT_SOURCE_DIR}/ut-core/framework/ut-control/include")
 set(GTEST_INCLUDE_DIR "${PROJECT_SOURCE_DIR}/ut-core/framework/gtest/linux/googletest-1.15.2/googletest/include")
+set(GMOCK_INCLUDE_DIR "${PROJECT_SOURCE_DIR}/ut-core/framework/gtest/linux/googletest-1.15.2/googlemock/include")
 
 # ----------------------
 # Common include validation 
@@ -267,6 +268,7 @@ target_include_directories(thermal_core PUBLIC
     ${UTCONTROL_INCLUDE_DIR}
     ${UTFRAMEWORK_INCLUDE_DIR}
     ${GTEST_INCLUDE_DIR}
+    ${GMOCK_INCLUDE_DIR}
     ${EXTRA_INCLUDE}
     ${COMMON_INCLUDE_DIR}
 )
