@@ -118,7 +118,7 @@ double initialTemperatureForSensor(const vcomponent::utility::ThermalSensorConfi
     const double minTemperature = config.operationalTemperatureCelsius.min;
     const double maxTemperature = config.operationalTemperatureCelsius.max;
 
-    if (maxTemperature > minTemperature)
+    if (maxTemperature >= minTemperature)
     {
         return minTemperature + ((maxTemperature - minTemperature) / 2.0);
     }
